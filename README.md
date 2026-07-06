@@ -1,42 +1,63 @@
 <h1 align="center">Hi 👋, I'm Atta Ul Rehman</h1>
 
 <h3 align="center">
-Software Engineer | Full Stack Developer | Mobile App Developer | Founder of AUR CodeTech
+Software Engineer | Full Stack Developer | Software Solution Architect
 </h3>
 
 <p align="center">
-Building modern software solutions for Web, Mobile, Desktop, and AI-powered applications.
+Passionate about building innovative software solutions across Web, Mobile, Desktop, Cloud, AI, and Enterprise platforms.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineer;Full+Stack+Developer;Mobile+App+Developer;Building+Modern+Software+Solutions;Always+Learning+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Software+Engineer;Full+Stack+Developer;Mobile+Application+Developer;Desktop+Application+Developer;Cloud+Solutions;AI+Integration;Problem+Solver;Building+Scalable+Software" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 💡 About Me
 
-I'm a passionate **Software Engineer** who enjoys building modern, scalable, and user-friendly software.
+I'm a passionate **Software Engineer** dedicated to designing and developing reliable, scalable, and high-performance software solutions.
 
-I work across multiple technologies to develop:
+I enjoy solving complex problems, learning modern technologies, and transforming ideas into real-world applications.
 
-- 🌐 Modern Websites
-- 📱 Mobile Applications
-- 🖥 Desktop Applications
-- ⚙️ Backend APIs
-- ☁️ Cloud-based Solutions
-- 🤖 AI-powered Applications
-
-I'm also the **Founder of AUR CodeTech**, where I help businesses turn ideas into high-quality digital products.
+My expertise spans multiple domains of software development, allowing me to build complete digital solutions from concept to deployment.
 
 ---
 
-# 🚀 Tech Stack
+# 🚀 Areas of Expertise
+
+🌐 Web Application Development
+
+📱 Mobile Application Development
+
+🖥 Desktop Application Development
+
+⚙ Backend Development & REST APIs
+
+☁ Cloud-Based Solutions
+
+🤖 AI-Powered Applications
+
+🗄 Database Design & Development
+
+🏢 Enterprise Software Solutions
+
+🛒 E-Commerce Systems
+
+📊 Business Management Systems
+
+🔐 Authentication & Security
+
+💳 Payment Gateway Integration
+
+---
+
+# 🛠 Technology Stack
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cs" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,cs,c,cpp" />
 </p>
 
 ### Frontend
@@ -48,122 +69,68 @@ I'm also the **Founder of AUR CodeTech**, where I help businesses turn ideas int
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,dotnet" />
 </p>
 
-### Mobile Development
+### Mobile
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,react" />
 </p>
 
+### Desktop
+
+Java • C# • Electron
+
 ### Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,postgres" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase" />
 </p>
 
-### Tools & Technologies
+### Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vercel,netlify" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,netlify" />
 </p>
 
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Atta9196&show_icons=true&theme=tokyonight"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atta9196&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Atta9196&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atta9196&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-- 🌐 AUR CodeTech Website
-- 📱 Mobile Applications
-- 🚲 Rent My Bike
-- 🎁 Gift Card UI
-- 💼 Freelance Projects
-- ⚡ JavaScript Challenges
-
----
-
-# 🌱 Currently Learning
-
-- Advanced JavaScript
-- React Native
-- MERN Stack
-- Next.js
-- Cloud Computing
-- AI Integration
-- System Design
-
----
-
-# 🎯 2026 Goals
-
-- 🚀 Build world-class software products
-- 💼 Grow AUR CodeTech into a leading software agency
-- 🌍 Work with international clients
-- 📱 Launch SaaS and Mobile Applications
-- 🤖 Integrate AI into real-world solutions
-
----
-
-# 📫 Connect With Me
+### Design
 
 <p>
-
-🌐 Portfolio:
-<br>
-https://aur-code-tech-website.vercel.app/
-
-<br><br>
-
-💼 GitHub:
-<br>
-https://github.com/Atta9196
-
+<img src="https://skillicons.dev/icons?i=figma,ps" />
 </p>
 
 ---
+
+# 🌱 Currently Exploring
+
+• Artificial Intelligence
+
+• Cloud Computing
+
+• System Design
+
+• Mobile Development
+
+• Modern Backend Architectures
+
+• DevOps
+
+• Software Architecture
+
+---
+
+# 🎯 Mission
+
+To build impactful software products that solve real-world problems while continuously expanding my knowledge across multiple areas of software engineering.
+
+---
+
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Atta9196&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-
+<img src="https://komarev.com/ghpvc/?username=Atta9196&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
-
----
 
 <h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
+⭐ Thanks for visiting my profile! Let's build something amazing together.
 </h3>
